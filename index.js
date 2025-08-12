@@ -74,4 +74,8 @@ app.get('/eliminar/:id', (req, res) => {
     res.redirect('/');
 });
 
-app.listen(3003, () => console.log('Servidor en http://localhost:3003'));
+// app.listen(3003, () => console.log('Servidor en http://localhost:3003'));
+
+app.listen(process.env.ALWAYSDATA_HTTPD_PORT, process.env.ALWAYSDATA_HTTPD_IP, () => {
+    console.log(`Servidor en http://${process.env.ALWAYSDATA_HTTPD_IP}:${process.env.ALWAYSDATA_HTTPD_PORT}`);
+});
