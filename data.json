@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nombre": "Camiseta",
+    "precio": 20.5
+  },
+  {
+    "id": 2,
+    "nombre": "Pantalón",
+    "precio": 29.99
+  },
+  {
+    "id": 1755022350929,
+    "nombre": "Tota",
+    "precio": 14.99
+  }
+]

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de Productos</title>
+</head>
+<body>
+    <h1>Productos</h1>
+    <a href="/nuevo">➕ Nuevo Producto</a>
+    <ul>
+        <% productos.forEach(p => { %>
+            <li>
+                <%= p.nombre %> - $<%= p.precio %>
+                [<a href="/editar/<%= p.id %>">Editar</a>]
+                [<a href="/eliminar/<%= p.id %>" onclick="return confirm('¿Eliminar?')">Eliminar</a>]
+            </li>
+        <% }) %>
+    </ul>
+</body>
+</html>
